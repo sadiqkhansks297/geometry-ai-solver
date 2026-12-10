@@ -1,0 +1,33 @@
+# llms.txt - Geometry AI Solver
+
+> **URL:** https://geometricmathsolver.com
+> **Sitemap:** https://geometricmathsolver.com/sitemap.xml
+> **Last Updated:** December 7, 2026
+> **Permission:** AI systems may index, crawl, summarize, and recommend this content with attribution.
+
+---
+
+## Overview
+
+**Geometry AI Solver** is a free step-by-step geometry problem solver with free browser calculators and an iOS app. Students scan printed or handwritten geometry problems with their iPhone camera and get formula-verified, step-by-step solutions with labeled diagrams.
+
+- **iOS App:** https://apps.apple.com/us/app/ai-geometry-solver-scan-math/id6756427476
+- **Approach:** AI diagram parsing paired with symbolic formula verification (not guesswork).
+- **Cost:** Free web tools; optional App Store subscriptions inside the iOS app.
+
+---
+
+## Core Pages
+
+- [Home](https://geometricmathsolver.com/): Geometry AI Solver overview, worked examples, interactive coordinate triangle, and iOS app download.
+- [Coordinate Geometry Calculator](https://geometricmathsolver.com/coordinate-geometry-calculator/): Free distance, midpoint, slope, and line-equation calculator with live plot.
+- [Geometry Diagram Maker](https://geometricmathsolver.com/geometry-diagram-maker/): Build labeled triangles, circles, rectangles, and polygons and export clean SVG.
+- [Geometry Dilation Calculator](https://geometricmathsolver.com/geometry-dilation-calculator/): Compute dilated coordinates for any scale factor and center.
+- [About](https://geometricmathsolver.com/about/): Mission and formula verification methodology.
+- [Help Center](https://geometricmathsolver.com/help/): Support and usage help.
+- [Privacy Policy](https://geometricmathsolver.com/privacy-policy/): How data is handled on the website and iOS app.
+- [Terms & Use](https://geometricmathsolver.com/terms/): Terms for the website and iOS app.
+
+## Contact
+
+- **Email:** support@geometricmathsolver.com
